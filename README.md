@@ -1,16 +1,18 @@
-## Hi there 👋
+# Iman Mehrabi
 
-<!--
-**imanjj34/imanjj34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial engineering student at Yazd University. I build practical tools for students — mostly in Python.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[industrial-engineering-course-planner](https://github.com/imanjj34/industrial-engineering-course-planner)** — Persian/RTL course planner: preliminary and main registration, weekly planner, auto-generated conflict-free plans. [Live site](https://industrial-engineering-course-planner.up.railway.app/)
+- **[jeton_resevation](https://github.com/imanjj34/jeton_resevation)** — Windows desktop tool for reserving meals through Yazd University's Jeton system.
+- **[Monitoring_System](https://github.com/imanjj34/Monitoring_System)** — Dormitory attendance and rest monitoring system (C++).
+
+## Stack
+
+Python · Flask · SQLAlchemy · SQLite · JavaScript · C++
+
+## Contact
+
+- Telegram: [@imehrabi](https://t.me/imehrabi)
+- Email: imanmehrabe@gmail.com
