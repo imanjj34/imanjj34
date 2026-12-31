@@ -26,16 +26,6 @@ I build practical tools for students — mostly in Python.
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Iman's GitHub stats](https://github-readme-stats.vercel.app/api?username=imanjj34&show_icons=true&hide_border=true&theme=transparent)
-
-</div>
-
----
-
 ## 📫 Contact
 
 <div align="center">
